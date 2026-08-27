@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+yfinance
+pandas
+ta
+plotly
+requests
+pydantic
+python-dotenv
